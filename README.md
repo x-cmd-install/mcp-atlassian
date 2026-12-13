@@ -14,11 +14,11 @@ x install mcp-atlassian
 
 ## Code insight
 
-Total: **135,750** lines of code across **374** files in the top 5 languages.
+Total: **136,035** lines of code across **375** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 133,768 | 6,787 | 21,263 | 312 |
+| Python | 134,053 | 6,798 | 21,288 | 313 |
 | Yaml | 1,127 | 106 | 81 | 55 |
 | Sh | 349 | 27 | 46 | 4 |
 | Toml | 158 | 2 | 19 | 1 |
@@ -33,26 +33,26 @@ Total: **135,750** lines of code across **374** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.24.10` (2026-12-10)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-13
 
 ## Popularity
 
-- **Stars**: 6,204 · **Forks**: 1,477 · **Open issues**: 645 · **Contributors**: 248
+- **Stars**: 6,204 · **Forks**: 1,478 · **Open issues**: 645 · **Contributors**: 248
 
 ## Totals (cumulative)
 
-- **Releases**: 85 · **Merged PRs**: 741 · **Open PRs**: 130 · **Closed issues**: 516 · **Open issues**: 129 · **Commits**: 821
+- **Releases**: 85 · **Merged PRs**: 749 · **Open PRs**: 130 · **Closed issues**: 516 · **Open issues**: 129 · **Commits**: 829
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 9 | 43 | 32 | 10 | 16 | 59 |
-| last60d | 2026-10-13 | 11 | 61 | 65 | 18 | 36 | 98 |
-| 90d | 2026-09-13 | 11 | 67 | 87 | 26 | 55 | 100 |
-| last180d | 2026-06-15 | 15 | 157 | 124 | 83 | 79 | 260 |
-| 360d | 2025-12-17 | 35 | 429 | 130 | 225 | 116 | 483 |
-| last720d | 2024-12-22 | 85 | 733 | 130 | 511 | 129 | 798 |
+| 30d | 2026-11-13 | 7 | 43 | 31 | 9 | 16 | 38 |
+| last60d | 2026-10-14 | 11 | 69 | 62 | 17 | 36 | 106 |
+| 90d | 2026-09-14 | 11 | 75 | 86 | 26 | 55 | 106 |
+| last180d | 2026-06-16 | 15 | 164 | 124 | 83 | 79 | 265 |
+| 360d | 2025-12-18 | 35 | 436 | 130 | 224 | 116 | 491 |
+| last720d | 2024-12-23 | 85 | 741 | 130 | 511 | 129 | 806 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for mcp-atlassian lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:38:24Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:36:46Z._
