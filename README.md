@@ -37,22 +37,22 @@ Total: **136,035** lines of code across **375** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,206 · **Forks**: 1,478 · **Open issues**: 645 · **Contributors**: 248
+- **Stars**: 6,212 · **Forks**: 1,482 · **Open issues**: 645 · **Contributors**: 248
 
 ## Totals (cumulative)
 
-- **Releases**: 85 · **Merged PRs**: 749 · **Open PRs**: 132 · **Closed issues**: 515 · **Open issues**: 130 · **Commits**: 829
+- **Releases**: 85 · **Merged PRs**: 749 · **Open PRs**: 136 · **Closed issues**: 515 · **Open issues**: 130 · **Commits**: 829
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 6 | 43 | 33 | 9 | 16 | 38 |
-| last60d | 2026-10-15 | 11 | 68 | 63 | 15 | 28 | 106 |
-| 90d | 2026-09-15 | 11 | 74 | 86 | 24 | 54 | 106 |
-| last180d | 2026-06-17 | 15 | 164 | 126 | 81 | 80 | 265 |
-| 360d | 2025-12-19 | 35 | 436 | 132 | 223 | 117 | 491 |
-| last720d | 2024-12-24 | 85 | 741 | 132 | 510 | 130 | 806 |
+| 30d | 2026-11-15 | 6 | 37 | 29 | 7 | 9 | 38 |
+| last60d | 2026-10-16 | 11 | 68 | 63 | 15 | 28 | 106 |
+| 90d | 2026-09-16 | 11 | 74 | 90 | 23 | 54 | 106 |
+| last180d | 2026-06-18 | 15 | 163 | 130 | 81 | 80 | 265 |
+| 360d | 2025-12-20 | 35 | 436 | 136 | 223 | 117 | 491 |
+| last720d | 2024-12-25 | 85 | 741 | 136 | 510 | 130 | 806 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for mcp-atlassian lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:27:36Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:32:18Z._
