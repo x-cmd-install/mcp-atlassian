@@ -47,12 +47,12 @@ Total: **136,035** lines of code across **375** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 4 | 34 | 34 | 8 | 4 | 38 |
-| last60d | 2026-10-20 | 11 | 67 | 71 | 15 | 26 | 106 |
-| 90d | 2026-09-20 | 11 | 72 | 100 | 24 | 53 | 106 |
-| last180d | 2026-06-22 | 15 | 161 | 140 | 81 | 80 | 265 |
-| 360d | 2025-12-24 | 35 | 435 | 146 | 223 | 117 | 491 |
-| last720d | 2024-12-29 | 85 | 741 | 146 | 511 | 130 | 806 |
+| 30d | 2026-11-20 | 4 | 33 | 31 | 8 | 4 | 38 |
+| last60d | 2026-10-21 | 11 | 67 | 70 | 15 | 26 | 106 |
+| 90d | 2026-09-21 | 11 | 72 | 99 | 24 | 51 | 106 |
+| last180d | 2026-06-23 | 15 | 161 | 140 | 81 | 80 | 265 |
+| 360d | 2025-12-25 | 35 | 435 | 146 | 223 | 117 | 491 |
+| last720d | 2024-12-30 | 85 | 741 | 146 | 511 | 130 | 806 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for mcp-atlassian lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:16:41Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:06:09Z._
