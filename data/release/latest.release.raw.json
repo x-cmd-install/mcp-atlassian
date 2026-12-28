@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/sooperset/mcp-atlassian/releases/499202677",
-  "assets_url": "https://api.github.com/repos/sooperset/mcp-atlassian/releases/499202677/assets",
-  "upload_url": "https://uploads.github.com/repos/sooperset/mcp-atlassian/releases/499202677/assets{?name,label}",
-  "html_url": "https://github.com/sooperset/mcp-atlassian/releases/tag/v0.25.1",
-  "id": 499202677,
+  "url": "https://api.github.com/repos/sooperset/mcp-atlassian/releases/499360252",
+  "assets_url": "https://api.github.com/repos/sooperset/mcp-atlassian/releases/499360252/assets",
+  "upload_url": "https://uploads.github.com/repos/sooperset/mcp-atlassian/releases/499360252/assets{?name,label}",
+  "html_url": "https://github.com/sooperset/mcp-atlassian/releases/tag/v0.25.2",
+  "id": 499360252,
   "author": {
     "login": "sooperset",
     "id": 32061883,
@@ -25,20 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDONYN7OM4dwTp1",
-  "tag_name": "v0.25.1",
-  "target_commitish": "12ddc856d6ebc98f66bf0093cc22a0746d47c607",
-  "name": "v0.25.1",
+  "node_id": "RE_kwDONYN7OM4dw6H8",
+  "tag_name": "v0.25.2",
+  "target_commitish": "d0a4fdcbce6553829a0523ed0eb685fb230db20c",
+  "name": "v0.25.2",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-27T05:13:17Z",
-  "updated_at": "2026-12-27T05:13:39Z",
-  "published_at": "2026-12-27T05:13:39Z",
+  "created_at": "2026-12-27T08:23:10Z",
+  "updated_at": "2026-12-27T09:04:44Z",
+  "published_at": "2026-12-27T09:04:44Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/sooperset/mcp-atlassian/tarball/v0.25.1",
-  "zipball_url": "https://api.github.com/repos/sooperset/mcp-atlassian/zipball/v0.25.1",
-  "body": "Existing setups work as before. Tool names, parameters and defaults do not change.\n\n## ✨ Features\n\n### Setup\n\n- **An AI agent can set up the server for you.** Paste this into Claude Code, Codex, Cursor or another agent that can run commands on your computer:\n\n  ```text\n  Set up mcp-atlassian for me by following https://mcp-atlassian.soomiles.com/docs/agent-setup.md\n  ```\n\n  The agent asks for your site address, creates the settings file and adds the server to your client. You paste the API token into the file, not into the chat (#2101).\n- **`mcp-atlassian --check` tells you whether your settings work.** It signs in once to each product you configured and prints one line for each. If a sign-in fails, it prints the reason and exits with code 1 (#2101).\n\n### Server\n\n- **`TOOL_LIST_PROFILE=compact` shortens the tool list from 98 tools to 28.** The list keeps 25 common tools and adds `search_tools`, `run_read_tool` and `run_write_tool`, which find and run the others. This helps clients that put every tool description in the first prompt. In our comparison on an earlier prototype, the full list solved 144 of 144 runs and the compact list 134, so the full list stays the default (#2100, part of #1104).\n\n  On a shared server the setting applies to everyone. Write operations outside the 25 tools go through `run_write_tool`, so check the target name and arguments before you approve a call.\n\n**Full Changelog**: https://github.com/sooperset/mcp-atlassian/compare/v0.25.0...v0.25.1\n"
+  "tarball_url": "https://api.github.com/repos/sooperset/mcp-atlassian/tarball/v0.25.2",
+  "zipball_url": "https://api.github.com/repos/sooperset/mcp-atlassian/zipball/v0.25.2",
+  "body": "Your settings and tool names keep working. If you restrict tools, read **Before you upgrade** first: two existing Jira tools can now delete.\n\n## Before you upgrade\n\n- **`jira_edit_comment` can delete a comment and `jira_update_issue` can delete attachments.** If you allow these tools in `ENABLED_TOOLS` or in your client, that permission now covers deleting too. Read-only mode still blocks both (#2094).\n\n## ✨ Features\n\n### Server\n\n- **Scoped API tokens now work on Cloud, including tokens for service accounts.** Set `ATLASSIAN_CLOUD_ID` along with the username and token. Atlassian rejects these tokens at your site address, so the server sends the requests through `api.atlassian.com`. You can leave out the site URLs. A scoped token you create for your own account covers one product, so create one for Jira and one for Confluence. See [Service account (Cloud)](https://mcp-atlassian.soomiles.com/docs/authentication#service-account-cloud) for the scopes (#1193, #2104, #781).\n- **The opt-in compact tool list finds hidden tools more reliably.** With `TOOL_LIST_PROFILE=compact`, search puts tools whose names match first and explains how to run them. Reading page labels and linking issues are on the first list. Comparing page versions and editing comments moved to search. If your filters leave only a few tools, the server lists those tools directly (#2105, #2109, part of #1104).\n\n  We gave two models 36 tasks, three times each, on a simulated Cloud site. The compact list solved 213 of 216 runs and the full list 215, but the compact list needed 434 tool calls against 280. The full list stays the default.\n\n### Jira\n\n- **Delete a comment** with `jira_edit_comment` and `action=\"delete\"`. **Delete attachments** with `delete_attachments` in `jira_update_issue`. The server only deletes attachments that belong to the issue you name (#2094).\n\n## 🐛 Fixed\n\n### Jira\n\n- Markdown images sent to Jira Cloud become links. Before, a stray `!` was left in front of the link, and images without alt text stayed as raw Markdown (#1903).\n- The description of `link_type` in `jira_create_issue_link` now asks for the link type name set up on your site. It used to suggest \"Relates to\", which many sites only use as display text (#2109).\n\n### Confluence\n\n- Lists nested with 2 or 3 spaces stay nested when you write a page in Markdown. Before, they were flattened or merged into the parent item (#1997, #2106, fixes #1910).\n- `confluence_get_page` no longer claims to return labels, which it never did. Its metadata now has `labels_checked: false`, and `confluence_get_labels` reads them (#2109).\n\n### Server\n\n- After you stop a call, the next call no longer risks reusing its closed connection (#2103).\n\n## 📚 Documentation\n\n- Every page of the [documentation](https://mcp-atlassian.soomiles.com) now matches the current server, and `.env.example` is shorter (#2107). The installation page also shows how to pin a version, as suggested in #1986.\n\n## Contributors\n\nThank you to @clwluvw (#1193), @snakecase (#2094), @star7js (#1903), @AyushRajSinghParihar (#1997) and @buraksakmak27-cpu (#1986).\n\n**Full Changelog**: https://github.com/sooperset/mcp-atlassian/compare/v0.25.1...v0.25.2\n",
+  "mentions_count": 5
 }
