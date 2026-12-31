@@ -14,7 +14,7 @@ x install mcp-atlassian
 
 ## Code insight
 
-Total: **149,656** lines of code across **440** files in the top 5 languages.
+Total: **149,670** lines of code across **440** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -33,26 +33,26 @@ Total: **149,656** lines of code across **440** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.25.2` (2026-12-27)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-31
 
 ## Popularity
 
-- **Stars**: 6,257 · **Forks**: 1,504 · **Open issues**: 658 · **Contributors**: 265
+- **Stars**: 6,261 · **Forks**: 1,505 · **Open issues**: 660 · **Contributors**: 265
 
 ## Totals (cumulative)
 
-- **Releases**: 89 · **Merged PRs**: 894 · **Open PRs**: 92 · **Closed issues**: 581 · **Open issues**: 77 · **Commits**: 974
+- **Releases**: 89 · **Merged PRs**: 895 · **Open PRs**: 95 · **Closed issues**: 581 · **Open issues**: 79 · **Commits**: 975
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 6 | 148 | 26 | 10 | 9 | 181 |
-| last60d | 2026-10-31 | 15 | 199 | 43 | 28 | 19 | 251 |
-| 90d | 2026-10-01 | 15 | 211 | 55 | 50 | 30 | 251 |
-| last180d | 2026-07-03 | 19 | 305 | 87 | 117 | 51 | 386 |
-| 360d | 2026-01-04 | 36 | 555 | 92 | 280 | 69 | 592 |
-| last720d | 2025-01-09 | 89 | 886 | 92 | 575 | 77 | 951 |
+| 30d | 2026-12-01 | 6 | 148 | 29 | 10 | 11 | 182 |
+| last60d | 2026-11-01 | 15 | 200 | 46 | 28 | 21 | 252 |
+| 90d | 2026-10-02 | 15 | 212 | 57 | 50 | 30 | 252 |
+| last180d | 2026-07-04 | 19 | 306 | 90 | 116 | 53 | 387 |
+| 360d | 2026-01-05 | 36 | 549 | 95 | 279 | 71 | 593 |
+| last720d | 2025-01-10 | 89 | 887 | 95 | 575 | 79 | 952 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for mcp-atlassian lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:34:33Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:27:22Z._
