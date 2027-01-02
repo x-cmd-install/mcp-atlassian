@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.25.2"
   latestRelease: "v0.25.2"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:58:30Z
+  collectedAt: 2027-01-02T06:24:45Z
 timeline:
   created: 2024-12-03
   lastCommit: 2026-12-31
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-12-27
   lastPrerelease: 
 popularity:
-  star: 6261
+  star: 6262
   watcher: 24
-  fork: 1513
+  fork: 1514
   release: 89
   contributor: 264
-  pullRequest: 1363
+  pullRequest: 1365
   issue: 661
 language:
   Python: 6512505
@@ -31,63 +31,63 @@ language:
 totalBytes: 6543887
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 6
     mergedPR: 148
-    openPR: 39
+    openPR: 41
     closedIssue: 10
     openIssue: 12
     commit: 182
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 15
     mergedPR: 200
-    openPR: 55
+    openPR: 57
     closedIssue: 28
     openIssue: 22
     commit: 252
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 15
     mergedPR: 212
-    openPR: 67
+    openPR: 69
     closedIssue: 50
     openIssue: 31
     commit: 252
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 19
     mergedPR: 305
-    openPR: 100
+    openPR: 101
     closedIssue: 116
     openIssue: 54
     commit: 387
   last360d:
-    since: 2026-01-06
-    release: 36
-    mergedPR: 548
-    openPR: 105
-    closedIssue: 277
+    since: 2026-01-07
+    release: 35
+    mergedPR: 547
+    openPR: 107
+    closedIssue: 276
     openIssue: 72
     commit: 593
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 89
     mergedPR: 887
-    openPR: 105
-    closedIssue: 575
+    openPR: 107
+    closedIssue: 574
     openIssue: 80
     commit: 952
 total:
   release: 89
   mergedPR: 895
-  openPR: 105
+  openPR: 107
   closedIssue: 581
   openIssue: 80
   commit: 975
 ---
 path: /home/runner/.x-repo/github.com/sooperset/mcp-atlassian
-collectedAt: 2027-01-01T06:58:32Z
+collectedAt: 2027-01-02T06:24:47Z
 loc:
   Python:
     code: 147472
